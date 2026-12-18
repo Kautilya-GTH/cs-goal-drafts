@@ -1,0 +1,47 @@
+{
+  "_note": "Synthetic data. Every company, person, deal, call and goal below is invented.",
+  "goal_types": [
+    {"type_id": "GT-ADOPT", "name": "Adoption"},
+    {"type_id": "GT-EFF", "name": "Operational efficiency"},
+    {"type_id": "GT-GROW", "name": "Expansion"},
+    {"type_id": "GT-OTHER", "name": "Other"}
+  ],
+  "goal_library": [
+    {"template_id": "TPL-ONBOARD-USERS", "goal_type": "GT-ADOPT", "name": "Onboard target users",
+     "keywords": ["onboard", "users", "rollout", "adoption", "log in"]},
+    {"template_id": "TPL-REPLACE-MANUAL", "goal_type": "GT-EFF", "name": "Replace a manual process",
+     "keywords": ["spreadsheet", "manual", "paper", "replace"]},
+    {"template_id": "TPL-CUT-TIME", "goal_type": "GT-EFF", "name": "Reduce time spent on a task",
+     "keywords": ["reduce", "faster", "time", "hours"]},
+    {"template_id": "TPL-NEW-TEAM", "goal_type": "GT-GROW", "name": "Expand to a new team",
+     "keywords": ["expand", "another team", "next team", "second site"]}
+  ],
+  "accounts": [
+    {"account_id": "ACC-001", "name": "Northwind Logistics", "csm": "csm.priya", "services_customer": true},
+    {"account_id": "ACC-002", "name": "Harbor Lane Foods", "csm": null, "services_customer": true},
+    {"account_id": "ACC-003", "name": "Acme Field Services", "csm": "csm.dan", "services_customer": false}
+  ],
+  "opportunities": [
+    {"opportunity_id": "OPP-2001", "account_id": "ACC-001", "stage": "Negotiation",
+     "close_date": "2026-03-01", "crm_notes": "Two depots first, then the rest in Q3."},
+    {"opportunity_id": "OPP-2002", "account_id": "ACC-002", "stage": "Negotiation",
+     "close_date": "2026-02-20", "crm_notes": "Food safety logs across 25 kitchens."},
+    {"opportunity_id": "OPP-2003", "account_id": "ACC-003", "stage": "Proposal",
+     "close_date": "2026-02-15", "crm_notes": "Replacing a job tracking spreadsheet."}
+  ],
+  "calls": [
+    {"call_id": "CALL-801", "opportunity_id": "OPP-2001", "date": "2026-02-10", "lines": [
+      {"t": "00:03:20", "speaker": "Maya Chen", "text": "Our goal is to onboard all 40 drivers at the two pilot depots by 2026-04-30."},
+      {"t": "00:09:05", "speaker": "Maya Chen", "text": "We want to reduce dispatch planning from 3 hours a day to 1 hour."},
+      {"t": "00:14:40", "speaker": "Maya Chen", "text": "If the pilot works we plan to expand to the next team, the six remaining depots."},
+      {"t": "00:18:10", "speaker": "Maya Chen", "text": "Honestly the coffee at the depot is the real problem."}
+    ]},
+    {"call_id": "CALL-802", "opportunity_id": "OPP-2002", "date": "2026-02-12", "lines": [
+      {"t": "00:04:15", "speaker": "Leo Martins", "text": "We need to replace paper temperature logs in every kitchen."},
+      {"t": "00:11:30", "speaker": "Leo Martins", "text": "Our aim is to pass the next health inspection with zero missing records."}
+    ]},
+    {"call_id": "CALL-803", "opportunity_id": "OPP-2003", "date": "2026-02-01", "lines": [
+      {"t": "00:02:00", "speaker": "Sam Okafor", "text": "We want to replace the spreadsheet for 8 technicians before spring."}
+    ]}
+  ]
+}
