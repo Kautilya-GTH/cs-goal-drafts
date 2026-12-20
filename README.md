@@ -1,4 +1,4 @@
-# CS goal drafts
+# Gainsight goal automation
 
 **When a deal closes, draft the customer's success goals so the CSM reviews and activates them instead of writing them from scratch.**
 
